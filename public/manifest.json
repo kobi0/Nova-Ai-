@@ -1,0 +1,20 @@
+
+{
+  "name": "Nova Life Orchestrator",
+  "short_name": "Nova",
+  "description": "The AI-Powered Personal Life Orchestrator",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "https://pipe.bot/api/v1/assets/81c8f1e6-52c7-4952-ba78-7f9188e6328d",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

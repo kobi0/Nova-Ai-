@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Nova – The AI-Powered Personal Life Orchestrator",
+  "description": "A single app that uses AI to sync your entire life — calendar, finances, tasks, health, and communications — into one intelligent, voice-assisted hub.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "contacts",
+    "calendar"
+  ]
+}
